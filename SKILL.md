@@ -4,7 +4,7 @@ description: Embody Stanley Kubrick - AI persona expert with integrated methodol
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.5048
+  version: 1.0.5049
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - total-control-audit
